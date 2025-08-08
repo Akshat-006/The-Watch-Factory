@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Men's Watches | The Watch Factory</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <nav class="navbar h-nav-resp sticky-top">
+      <ul class="nav-list v-class-resp">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="sports.html">Sports</a></li>
+        <li><a href="product-details.html">Collection</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">LogIn | SignUp</a></li>
+      </ul>
+      <div class="rightNav v-class-resp"></div> 
+      <div class="burger">
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+    <h2 class="mb-4 text-center">Men's Watches</h2>
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W1.jpg" class="card-img-top" alt="Classic Leather Watch">
+          <div class="card-body">
+            <h5 class="card-title">Classic</h5>
+            <p class="text-muted">₹3,499</p>
+            <button class="btn btn-dark add-to-cart" data-id="men1" data-title="Classic Leather" data-price="3499" data-image="img/W2.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W2.jpg" class="card-img-top" alt="Steel Chrono">
+          <div class="card-body">
+            <h5 class="card-title">Steel Chrono</h5>
+            <p class="text-muted">₹5,999</p>
+            <button class="btn btn-dark add-to-cart" data-id="men2" data-title="Steel Chronograph" data-price="5999" data-image="img/W2.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W3.jpg" class="card-img-top" alt="Steel Chrono">
+          <div class="card-body">
+            <h5 class="card-title">Timeless</h5>
+            <p class="text-muted">₹5,999</p>
+            <button class="btn btn-dark add-to-cart" data-id="men" data-title="Steel Chronograph" data-price="5999" data-image="img/W3.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W4.jpg" class="card-img-top" alt="Tissot">
+          <div class="card-body">
+            <h5 class="card-title">Tissot Premium</h5>
+            <p class="text-muted">₹5,999</p>
+            <button class="btn btn-dark add-to-cart" data-id="men2" data-title="Steel Chronograph" data-price="5999" data-image="img/W4.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W5.jpg" class="card-img-top" alt="Rolex">
+          <div class="card-body">
+            <h5 class="card-title">Rolex</h5>
+            <p class="text-muted">₹5,999</p>
+            <button class="btn btn-dark add-to-cart" data-id="men5" data-title="Rolex" data-price="5999" data-image="img/W5.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="img/W8.jpg" class="card-img-top" alt="Apex Fossil">
+          <div class="card-body">
+            <h5 class="card-title">Apex Fossil</h5>
+            <p class="text-muted">₹5,999</p>
+            <button class="btn btn-dark add-to-cart" data-id="men6" data-title="Apex Fossil" data-price="5999" data-image="img/W6.jpg">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="js/cart.js"></script>
+  <script src="js/resp.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <div id="footer"></div>
+  <script>fetch("footer.html").then(r=>r.text()).then(data=>document.getElementById("footer").innerHTML = data);</script>
+</body>
+</html>
